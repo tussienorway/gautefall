@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="nn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helgetur til Gautefall · 1.–3. januar 2027</title>
+  <meta name="description" content="Turplan på nynorsk for helgetur til Gautefall 1.–3. januar 2027: vêr og føre, framlegg til dagsprogram, skisenter, langrenn og pakkeliste." />
+  <style>
+    :root {
+      --bg: #f3f7fa;
+      --surface: #ffffff;
+      --surface-soft: #eef5f9;
+      --ink: #0f2233;
+      --ink-muted: #465b6e;
+      --fjord: #0f2d46;
+      --spruce: #1b5e57;
+      --spruce-soft: #e6f4f1;
+      --ice: #dff0fb;
+      --amber: #9a4b0a;
+      --amber-soft: #fef3e6;
+      --border: #d7e3ec;
+      --radius: 16px;
+      --shadow: 0 8px 24px rgba(15, 34, 51, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--spruce);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(155deg, #0d2236 0%, #163d5c 52%, #1d5754 100%);
+      color: #f8fbfe;
+      padding: 3.25rem 1.25rem 3.75rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -42px -10%;
+      height: 72px;
+      background: var(--bg);
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    }
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #bce4f8;
+      margin-bottom: 0.6rem;
+    }
+    .hero h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      margin: 0 0 1.5rem;
+      max-width: 640px;
+      color: #d9eaf5;
+      font-size: 1.06rem;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.6rem;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      backdrop-filter: blur(4px);
+    }
+    .hero-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .hero-nav a {
+      color: #0f2233;
+      background: #ffffff;
+      padding: 0.55rem 1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+    .hero-nav a.ghost {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: none;
+    }
+    .hero-nav a:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    /* Main layout */
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 4rem;
+    }
+
+    section {
+      margin-top: 2.25rem;
+    }
+    section:first-child {
+      margin-top: 0.5rem;
+    }
+
+    .section-head {
+      margin-bottom: 1rem;
+    }
+    .section-head h2 {
+      margin: 0 0 0.25rem;
+      font-size: 1.55rem;
+      letter-spacing: -0.015em;
+      color: var(--fjord);
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.97rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.35rem;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.12rem;
+      color: var(--fjord);
+    }
+    .card p {
+      margin: 0 0 0.7rem;
+      color: var(--ink);
+    }
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout {
+      background: var(--amber-soft);
+      border: 1px solid #f5d2a8;
+      border-left: 4px solid var(--amber);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1rem;
+      color: #4a2605;
+      font-size: 0.95rem;
+    }
+    .callout strong {
+      color: #361b03;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.55rem;
+    }
+    .tag-ice {
+      background: var(--ice);
+      color: #0e4a73;
+    }
+    .tag-spruce {
+      background: var(--spruce-soft);
+      color: var(--spruce);
+    }
+    .tag-amber {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .weather-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .weather-list li {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .weather-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .weather-period {
+      font-weight: 700;
+      color: var(--fjord);
+      display: block;
+    }
+    .weather-desc {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.55rem 0.9rem;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--fjord);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .btn-link:hover {
+      background: var(--ice);
+      text-decoration: none;
+    }
+    .btn-link.primary {
+      background: var(--spruce);
+      border-color: var(--spruce);
+      color: #ffffff;
+    }
+    .btn-link.primary:hover {
+      background: #154b45;
+    }
+
+    /* Day itinerary cards */
+    .day-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.4rem;
+      box-shadow: var(--shadow);
+    }
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .day-header h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: var(--fjord);
+    }
+    .day-date {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--spruce);
+      background: var(--spruce-soft);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .timeline {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .timeline li {
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 0.75rem;
+      align-items: baseline;
+    }
+    .time-slot {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .slot-body {
+      font-size: 0.96rem;
+    }
+    .slot-body strong {
+      color: var(--fjord);
+    }
+
+    .split-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+    .option-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      font-size: 0.93rem;
+    }
+    .option-box strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--fjord);
+    }
+
+    /* Interactive checklist */
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0.4rem 0 0;
+    }
+    .checklist li {
+      margin: 0.45rem 0;
+    }
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      cursor: pointer;
+      font-size: 0.95rem;
+      user-select: none;
+    }
+    .checklist input[type="checkbox"] {
+      margin-top: 0.25rem;
+      width: 1.05rem;
+      height: 1.05rem;
+      accent-color: var(--spruce);
+      flex-shrink: 0;
+    }
+    .checklist input:checked + span {
+      text-decoration: line-through;
+      color: var(--ink-muted);
+    }
+    .reset-btn {
+      margin-top: 0.9rem;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .reset-btn:hover {
+      background: var(--surface-soft);
+      color: var(--ink);
+    }
+
+    ul.clean-list {
+      margin: 0.4rem 0 0;
+      padding-left: 1.15rem;
+      color: var(--ink);
+      font-size: 0.95rem;
+    }
+    ul.clean-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      border-top: 1px solid var(--border);
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 2.4rem 1rem 3rem; }
+      .timeline li { grid-template-columns: 1fr; gap: 0.15rem; }
+      .day-card, .card { padding: 1.1rem 1.15rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Drangedal · Telemark · Turplan på nynorsk</span>
+      <h1>Helgetur til Gautefall</h1>
+      <p class="hero-sub">
+        Eit praktisk og balansert framlegg til nyttårshelga på Gautefallheia – med fersk vêrtrend, oppdatert informasjon om skisenter og langrenn, lokale spisestader og pakkeliste for vinterføre.
+      </p>
+      <div class="pills">
+        <span class="pill">📅 1.–3. januar 2027</span>
+        <span class="pill">🚗 Frå Grimstad · ca. 1 t 45 min</span>
+        <span class="pill">⛷️ Skisenteret ope 23.12–03.01</span>
+      </div>
+      <nav class="hero-nav" aria-label="Snarvegar">
+        <a href="#ver-og-fore">Vêr og føre</a>
+        <a href="#turplan" class="ghost">Framlegg til helgetur</a>
+        <a href="#stader" class="ghost">Stader på fjellet</a>
+        <a href="#pakkeliste" class="ghost">Pakkeliste</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- VÊR OG FØRE -->
+    <section id="ver-og-fore">
+      <div class="section-head">
+        <h2>Vêr og føre</h2>
+        <p>Sist sjekka tysdag 22. desember 2026. Følg live-lenkene under dei siste dagane før avreise.</p>
+      </div>
+
+      <div class="callout">
+        <strong>Viktig om langtidsvarsel:</strong> 10-dagarsvarselet rekk førebels fram til <strong>torsdag 31. desember 2026</strong>. Sjølve turhelga <strong>1.–3. januar 2027</strong> ligg difor enno utanfor det sikre varselet. Oppdater Yr.no rundt romjula for eksakt vêr for helga.
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag tag-ice">Verifisert trend fram mot nyttår</span>
+          <h3>Frå mild romjul til kaldare nyttår</h3>
+          <ul class="weather-list">
+            <li>
+              <span class="weather-period">22.–28. desember (romjula)</span>
+              <span class="weather-desc">Mildt og skiftande vêr med yr, sludd og lett snø (ca. 1 til 5 °C, lett snø 0,2–4,6 cm på fleire dagar).</span>
+            </li>
+            <li>
+              <span class="weather-period">29.–31. desember (mot nyttårsaftan)</span>
+              <span class="weather-desc">Det klårnar opp og vert tørrare og kaldare – delvis skya og temperaturar ned mot <strong>0 til −2 °C</strong> på nyttårsaftan.</span>
+            </li>
+            <li>
+              <span class="weather-period">Typisk vêr tidleg i januar (erfaringsgrunnlag)</span>
+              <span class="weather-desc">Tidleg januar på Gautefallheia byr vanlegvis på stabilt vintervêr frå nokre få minusgrader ned mot −8 til −12 °C i klårvêr, avbrote av mildare kystluft og snøbyer frå sørvest. Når mild romjul frys på mot nyttår, er det lurt å rekne med fast og hardt underlag i både bakkar og spor.</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-spruce">Anlegg og snøstatus</span>
+          <h3>Skisenteret og løypene i nyttårshelga</h3>
+          <ul class="clean-list">
+            <li><strong>Gautefall Skisenter:</strong> Sesongstart 23. desember 2026 med moderne snøproduksjon i gang. Held ope <strong>kvar dag i juleferien frå 23. desember 2026 til 3. januar 2027</strong>.</li>
+            <li><strong>Bakkar og heisar:</strong> 9 nedfartar i alle vanskegrader, 6-seters ekspressheis, 1 skitrekk og 2 rulleband (samla kapasitet ca. 4 000 personar i timen).</li>
+            <li><strong>Langrenn:</strong> Vidstrekt løypenett over <strong>Gautefallheia</strong> som knyter saman hyttefelta (m.a. mot Himmelriket), pluss <strong>Gautefall Biathlon</strong> med 4,3 km lysløype.</li>
+            <li><strong>Skiutleige:</strong> Komplett utstyr for alpint, snowboard og langrenn, samt hjelm, skibriller, pulk og rattkjelke ved skisenteret.</li>
+          </ul>
+
+          <div class="link-row">
+            <a class="btn-link primary" href="https://www.yr.no/nb/detaljer/tabell/1-29517/Norge/Telemark/Drangedal/Gautefall" target="_blank" rel="noopener">Yr.no · Detaljert varsel ↗</a>
+            <a class="btn-link" href="https://www.yr.no/nb/21-dagersvarsel/1-29517/Norge/Telemark/Drangedal/Gautefall" target="_blank" rel="noopener">Yr.no · 21-dagars ↗</a>
+            <a class="btn-link" href="https://gautefall.no/" target="_blank" rel="noopener">Gautefall.no ↗</a>
+            <a class="btn-link" href="https://skisporet.no/" target="_blank" rel="noopener">Skisporet.no ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FRAMLEGG TIL HELGETUR -->
+    <section id="turplan">
+      <div class="section-head">
+        <h2>Framlegg til helgetur</h2>
+        <p>Ei passeleg blanding av frisk fjelluft, skikøyring utan stress og god tid til å kose seg på kvelden.</p>
+      </div>
+
+      <div class="day-stack">
+        <!-- FREDAG -->
+        <article class="day-card">
+          <div class="day-header">
+            <h3>Fredag – Avreise, innlosjering og kveld på fjellet</h3>
+            <span class="day-date">1. januar 2027</span>
+          </div>
+          <ul class="timeline">
+            <li>
+              <span class="time-slot">Ettermiddag</span>
+              <div class="slot-body">
+                <strong>Køyretur frå Grimstad til Gautefall</strong> (ca. 1 t 45 min). Rekn gjerne litt ekstra margin dersom temperaturen ligg rundt null og vegen opp mot Gautefallheia er glatt.
+              </div>
+            </li>
+            <li>
+              <span class="time-slot">Innsjekk</span>
+              <div class="slot-body">
+                <strong>Land på hytta eller på Ski Lodge Gautefall.</strong> Pakk ut, fyr opp i peisen eller varm opp rommet, og sjekk fersk løypeprepping på Skisporet for laurdagen.
+              </div>
+            </li>
+            <li>
+              <span class="time-slot">Kveld</span>
+              <div class="slot-body">
+                <strong>Kort luftetur eller roleg middag:</strong> Vil du røre litt på beina etter køyreturen, er 4,3 km lysløype ved <strong>Gautefall Biathlon</strong> midt i blinken. Elles er det perfekt med ein roleg middag på <strong>Ski Lodge Gautefall</strong> (open i romjula og nyttårshelga 25.12–03.01) eller enkel kosemat på hytta.
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- LAURDAG -->
+        <article class="day-card">
+          <div class="day-header">
+            <h3>Laurdag – Hovuddag i bakken eller i sporet</h3>
+            <span class="day-date">2. januar 2027</span>
+          </div>
+          <ul class="timeline">
+            <li>
+              <span class="time-slot">Føremiddag</span>
+              <div class="slot-body">
+                <strong>Vel opplegg etter dagsform og føre:</strong>
+                <div class="split-options">
+                  <div class="option-box">
+                    <strong>Alternativ A · Alpint i skisenteret</strong>
+                    Start tidleg medan bakkane er nypreppa. 6-seters ekspressheis og 9 varierte nedfartar gir mykje køyring utan lange køar. Manglar du utstyr, kan alt leigast ved senteret.
+                  </div>
+                  <div class="option-box">
+                    <strong>Alternativ B · Langrenn på Gautefallheia</strong>
+                    Gå ein fin runde i det nypreppa løypenettet over Gautefallheia – til dømes i retning Himmelriket – med appelsin og varm drikke i sekken.
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="time-slot">Lunsj</span>
+              <div class="slot-body">
+                <strong>Rytterspranget Kafe</strong> på toppen av skibakken – lun stovestemning med ski inn/ut til både alpinbakken og langrennsløypene (og lett tilgjengeleg med bil). Alternativt <strong>Senterkafe</strong> rett nede ved skibakken.
+              </div>
+            </li>
+            <li>
+              <span class="time-slot">Ettermiddag</span>
+              <div class="slot-body">
+                <strong>Nokre siste rundar i bakken eller sporet</strong> før det mørknar tidleg i januar. For den som vil ha litt liv, er det afterski ved skisenteret.
+              </div>
+            </li>
+            <li>
+              <span class="time-slot">Kveld</span>
+              <div class="slot-body">
+                <strong>Badstue, peiskos og god middag.</strong> Enten à la carte på Ski Lodge Gautefall (sjekk opningstider på gautefall.no på førehand) eller ein skikkeleg helgemiddag på hytta.
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- SØNDAG -->
+        <article class="day-card">
+          <div class="day-header">
+            <h3>Søndag – Rolig føremiddagsøkt og heimreise</h3>
+            <span class="day-date">3. januar 2027</span>
+          </div>
+          <ul class="timeline">
+            <li>
+              <span class="time-slot">Morgon</span>
+              <div class="slot-body">
+                <strong>Lang frukost og kaffi utan hastverk.</strong> Pakk det meste klart før du går ut, så går avreisa lett etterpå.
+              </div>
+            </li>
+            <li>
+              <span class="time-slot">Føremiddag</span>
+              <div class="slot-body">
+                <strong>Ei siste fin økt ute:</strong> 1–2 timar i langrennssporet på Gautefallheia / Biathlon-lysløypa, eller nokre friske turar i Gautefall Skisenter (siste dag av juleferie-opninga).
+              </div>
+            </li>
+            <li>
+              <span class="time-slot">Ettermiddag</span>
+              <div class="slot-body">
+                <strong>Lunsj og køyretur heim til Grimstad</strong> medan det enno er godt dagslys på fjellvegen.
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- STADER PÅ FJELLET -->
+    <section id="stader">
+      <div class="section-head">
+        <h2>Nyttige stader på Gautefall</h2>
+        <p>Verifiserte tilbod i området. Sjekk gautefall.no for oppdaterte klokkeslett og eventuelle endringar i nyttårshelga.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag tag-spruce">Alpint &amp; utleige</span>
+          <h3>Gautefall Skisenter</h3>
+          <p>Gautefallveien 1155, 3750 Drangedal. 9 nedfartar, 6-seters ekspressheis, skitrekk, 2 rulleband og full skiutleige.</p>
+          <p><a href="https://gautefall.no/" target="_blank" rel="noopener">gautefall.no ↗</a> · tlf. 35 49 99 77</p>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-ice">Langrenn</span>
+          <h3>Gautefallheia &amp; Biathlon</h3>
+          <p>Samanhengande løypenett over heia frå hyttefelta, pluss Gautefall Biathlon med 4,3 km lysløype og 31 skyteskiver.</p>
+          <p><a href="https://gautefallheia.no/" target="_blank" rel="noopener">gautefallheia.no ↗</a> · <a href="https://skisporet.no/" target="_blank" rel="noopener">Skisporet ↗</a></p>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-amber">Mat &amp; kaffi</span>
+          <h3>Rytterspranget &amp; Ski Lodge</h3>
+          <p><strong>Rytterspranget Kafe</strong> ligg på toppen av bakken med ski inn/ut til både alpin og langrenn. <strong>Ski Lodge Gautefall</strong> har à la carte og overnatting, og <strong>Senterkafe</strong> ligg rett ved bakken.</p>
+          <p><a href="https://gautefall.no/mat-og-drikke/" target="_blank" rel="noopener">Mat og drikke på Gautefall ↗</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PAKKELISTE OG VINTERTIPS -->
+    <section id="pakkeliste">
+      <div class="section-head">
+        <h2>Pakkeliste og praktiske vintertips</h2>
+        <p>Huk av etter kvart som du pakkar – avkryssinga vert lagra lokalt i nettlesaren på telefonen.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>🚗 Vinterkøyring</h3>
+          <ul class="checklist">
+            <li><label><input type="checkbox" data-id="bil-dekk" /><span>Sjekk vinterdekk og dekktrykk før avreise</span></label></li>
+            <li><label><input type="checkbox" data-id="bil-spylar" /><span>Vinterspylarvæske, isskrape og snøkost</span></label></li>
+            <li><label><input type="checkbox" data-id="bil-lading" /><span>Ladekabel / planlegg lading (om elbil)</span></label></li>
+            <li><label><input type="checkbox" data-id="bil-refleks" /><span>Refleksvest, lommelykt og varmt pledd i bilen</span></label></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>🎿 Ski og føre rundt 0 °C</h3>
+          <ul class="checklist">
+            <li><label><input type="checkbox" data-id="ski-feller" /><span>Felleski eller klister/universalsmurning (fast skare etter mild romjul)</span></label></li>
+            <li><label><input type="checkbox" data-id="ski-alpint" /><span>Alpinski med skarpe kantar, støvlar og stavar (eller planlegg leige)</span></label></li>
+            <li><label><input type="checkbox" data-id="ski-hjelm" /><span>Hjelm, skibriller og solbriller</span></label></li>
+            <li><label><input type="checkbox" data-id="ski-sekk" /><span>Dagstursekk, termos, sitjeunderlag og gnagsårplaster</span></label></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>🧥 Klede og hyttekos</h3>
+          <ul class="checklist">
+            <li><label><input type="checkbox" data-id="kle-ull" /><span>Ullundertøy og gode ullsokkar (gjerne to skift)</span></label></li>
+            <li><label><input type="checkbox" data-id="kle-skall" /><span>Varmt mellomlag (fleece/ull) og vindtett jakke + bukse</span></label></li>
+            <li><label><input type="checkbox" data-id="kle-hender" /><span>Hue, buff og ekstra tørre vottar/hanskar</span></label></li>
+            <li><label><input type="checkbox" data-id="kle-inne" /><span>Varme tøflar/innesko, badetøy (til badstue) og lader</span></label></li>
+          </ul>
+        </article>
+      </div>
+
+      <button type="button" class="reset-btn" id="resetChecklist">Nullstill pakkelista</button>
+    </section>
+  </main>
+
+  <footer>
+    <span>Helgetur til Gautefall · 1.–3. januar 2027</span>
+    <span>Oppdatert 22. desember 2026 · Kjelder: Yr.no, Gautefall.no, Visit Telemark</span>
+  </footer>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "gautefall-2027-pakkeliste";
+      const boxes = document.querySelectorAll('input[type="checkbox"][data-id]');
+      let saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch (_) {
+        saved = {};
+      }
+      boxes.forEach((box) => {
+        const id = box.getAttribute("data-id");
+        if (saved[id]) box.checked = true;
+        box.addEventListener("change", () => {
+          saved[id] = box.checked;
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+          } catch (_) {}
+        });
+      });
+      const resetBtn = document.getElementById("resetChecklist");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          saved = {};
+          boxes.forEach((box) => { box.checked = false; });
+          try {
+            localStorage.removeItem(STORAGE_KEY);
+          } catch (_) {}
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
